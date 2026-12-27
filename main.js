@@ -43,14 +43,14 @@ function pull() {
   });
 }
 
-// The hero lettering slides in opposite directions while scrolling.
-const rows = document.querySelector('.rows');
+// The motto band slides while scrolling.
+const band = document.querySelector('.band');
 const still = matchMedia('(prefers-reduced-motion: reduce)');
 let queued = false;
 function frame() {
   queued = false;
   pull();
-  if (!still.matches && scrollY < innerHeight * 1.2) rows.style.setProperty('--s', `${scrollY * 0.35}px`);
+  if (!still.matches && scrollY < innerHeight * 1.2) band.style.setProperty('--s', `${scrollY * 0.35}px`);
 }
 addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(frame); } }, { passive: true });
 addEventListener('resize', pull);
