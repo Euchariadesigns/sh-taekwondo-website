@@ -14,7 +14,7 @@ const FOR = {
 function update() {
   const d = new FormData(form);
   const name = d.get('name').trim();
-  const text = `Hello SH Taekwondo${name ? `, my name is ${name}` : ''}. I'd like ${d.get('what').toLowerCase()} classes ${FOR[d.get('who')]}, ${d.get('how')}. How do I start?`;
+  const text = `Hello SH Taekwondo Academy.${name ? ` My name is ${name}.` : ''} I would like to enquire about ${d.get('what').toLowerCase()} training ${FOR[d.get('who')]} (${d.get('how')}). Please let me know the next steps.`;
   preview.textContent = text;
   send.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
 }
