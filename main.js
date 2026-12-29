@@ -14,7 +14,7 @@ const FOR = {
 function update() {
   const d = new FormData(form);
   const name = d.get('name').trim();
-  const text = `Hello SH Taekwondo Academy.${name ? ` My name is ${name}.` : ''} I would like to enquire about ${d.get('what').toLowerCase()} training ${FOR[d.get('who')]} (${d.get('how')}). Please let me know the next steps.`;
+  const text = `Hello SH Taekwondo Academy.${name ? ` My name is ${name}.` : ''} I would like to enquire about ${d.get('what').toLowerCase()} training ${FOR[d.get('who')]}, ${d.get('how')}. Please let me know the next steps.`;
   preview.textContent = text;
   send.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
 }
@@ -23,9 +23,9 @@ form.addEventListener('submit', (e) => { e.preventDefault(); send.click(); });
 update();
 
 // Links elsewhere on the page pre-fill the form.
-document.querySelectorAll('[data-who],[data-what]').forEach((a) => {
+document.querySelectorAll('[data-who],[data-what],[data-how]').forEach((a) => {
   a.addEventListener('click', () => {
-    for (const key of ['who', 'what']) {
+    for (const key of ['who', 'what', 'how']) {
       if (a.dataset[key]) form.elements[key].value = a.dataset[key];
     }
     update();
@@ -55,3 +55,16 @@ function frame() {
 addEventListener('scroll', () => { if (!queued) { queued = true; requestAnimationFrame(frame); } }, { passive: true });
 addEventListener('resize', pull);
 frame();
+
+// Phone and tablet menu.
+const menuBtn = document.querySelector('.menu-btn');
+const menu = document.getElementById('menu');
+function setMenu(open) {
+  menu.classList.toggle('open', open);
+  menuBtn.setAttribute('aria-expanded', open);
+}
+menuBtn.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
+});

@@ -13,8 +13,8 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
 <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/coach-ike.webp" as="image">
-<link rel="stylesheet" href="styles.css?v=98814f58">
+<link rel="preload" href="assets/img/hero-training.webp" as="image">
+<link rel="stylesheet" href="styles.css?v=be8d7c01">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -22,36 +22,58 @@
 
 <header class="bar">
   <a class="mark" href="#top" aria-label="SH Taekwondo Academy, home"><b>SH</b><span>Taekwondo<br>Academy</span></a>
-  <nav aria-label="Main">
-    <a href="#classes">Programmes</a>
-    <a href="#belts">Belts</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i></i><span>Menu</span></button>
+  <nav id="menu" aria-label="Main">
+    <a href="#club">Our club</a>
+    <a href="#programmes">Programmes</a>
+    <a href="#fees">Fees</a>
     <a href="#coaches">Coaches</a>
+    <a href="#visit">Where we train</a>
+    <a class="btn btn-white btn-small" href="#start">Join a class</a>
   </nav>
-  <a class="btn btn-white btn-small" href="#start">Join a class</a>
 </header>
 
 <main id="main">
 
 <section class="hero" id="top">
-  <p class="word" aria-hidden="true">Taekwondo</p>
+  <!-- Home page photo. To change it, replace assets/img/hero-training.webp with a blurred photo. -->
+  <img class="hero-photo" src="assets/img/hero-training.webp" width="1600" height="1068" alt="" fetchpriority="high">
   <div class="hero-text">
-    <h1>Where strength <br>meets discipline</h1>
-    <p>Taekwondo, fitness and self-defence training in Lagos for all ages, schools and organisations.</p>
+    <h1>SH Taekwondo Academy</h1>
+    <p class="slogan"><img src="assets/img/brush-red.svg" width="1000" height="200" alt="">Beyond the Art</p>
     <div class="actions">
-      <a class="btn btn-red" href="#start">Join a class</a>
-      <a class="btn btn-line" href="#classes">View programmes</a>
+      <a class="btn btn-white" href="#start">Join a class</a>
+      <a class="btn btn-ghost" href="#programmes">View programmes</a>
     </div>
   </div>
-  <div class="hero-coach">
-    <img class="brush red" src="assets/img/brush-red.svg" width="1000" height="200" alt="">
-    <img class="brush blue" src="assets/img/brush-blue.svg" width="1000" height="200" alt="">
-    <img class="spec" src="assets/img/coach-spec.webp" width="860" height="1000" alt="Coach Spec in a taekwondo uniform, arms folded">
-    <img class="ike" src="assets/img/coach-ike.webp" width="800" height="1200" alt="Coach Ike Odili in a black belt, fists raised" fetchpriority="high">
-  </div>
-  <div class="band" aria-hidden="true"><p>Beyond the art <i></i> Beyond the art <i></i> Beyond the art <i></i> Beyond the art <i></i> Beyond the art <i></i> Beyond the art <i></i> Beyond the art <i></i> Beyond the art <i></i> Beyond the art <i></i> Beyond the art <i></i> Beyond the art <i></i> Beyond the art <i></i> </p></div>
+  <div class="band" aria-hidden="true"><p>Taekwondo <i></i> Fitness <i></i> Self-defence <i></i> Taekwondo <i></i> Fitness <i></i> Self-defence <i></i> Taekwondo <i></i> Fitness <i></i> Self-defence <i></i> Taekwondo <i></i> Fitness <i></i> Self-defence <i></i> Taekwondo <i></i> Fitness <i></i> Self-defence <i></i> Taekwondo <i></i> Fitness <i></i> Self-defence <i></i> Taekwondo <i></i> Fitness <i></i> Self-defence <i></i> </p></div>
 </section>
 
-<section class="classes" id="classes">
+<section class="club" id="club">
+  <div class="split">
+    <h2>Our club</h2>
+    <div>
+      <p>SH Taekwondo Academy is a Lagos club where strength meets discipline. We train children, teenagers and adults in taekwondo, fitness and self-defence.</p>
+      <p>Our motto, <strong>Beyond the Art</strong>, guides how we teach. Technique matters, and so do the discipline, respect and confidence students carry into daily life.</p>
+    </div>
+  </div>
+  <img class="team" src="assets/img/team.webp" width="1280" height="840" loading="lazy" alt="Five SH Taekwondo instructors standing together with their arms folded, smiling">
+</section>
+
+<section class="what">
+  <h2>What is taekwondo?</h2>
+  <div>
+    <p>Taekwondo is a Korean martial art and an Olympic sport, known for fast, high and precise kicks.</p>
+    <p>Regular training improves fitness, flexibility, balance and focus. Students also learn courtesy, patience and self-control.</p>
+  </div>
+  <dl>
+    <div><dt>Tae</dt><dd>The foot</dd></div>
+    <div><dt>Kwon</dt><dd>The fist</dd></div>
+    <div><dt>Do</dt><dd>The way</dd></div>
+  </dl>
+</section>
+
+<section class="classes" id="programmes">
   <h2>Our programmes</h2>
   <div class="who">
     <details name="who" open>
@@ -64,18 +86,55 @@
     </details>
     <details name="who">
       <summary>Adults</summary>
-      <div><p>Adults can train in taekwondo, fitness or self-defence, in a group or individually. Beginners are welcome.</p><a href="#start" data-who="Me">Enquire about adult classes</a></div>
+      <div><p>Adults can train in taekwondo, fitness or self-defence, at the academy or in private sessions. Beginners are welcome.</p><a href="#start" data-who="Me">Enquire about adult classes</a></div>
     </details>
     <details name="who">
       <summary>Schools</summary>
-      <div><p>We deliver taekwondo sessions on your school's premises, giving pupils structured physical activity and practical lessons in discipline.</p><a href="#start" data-who="My school">Enquire for your school</a></div>
+      <div><p>We deliver taekwondo sessions on your school's premises, giving pupils structured physical activity and practical lessons in discipline.</p><a href="#schools">See school fees by area</a></div>
     </details>
     <details name="who">
       <summary>Organisations</summary>
       <div><p>We provide fitness and self-defence sessions for staff teams, associations and private groups.</p><a href="#start" data-who="My organisation">Enquire for your organisation</a></div>
     </details>
   </div>
-  <p class="also"><strong>Private</strong> and <strong>online</strong> sessions are also available.</p>
+</section>
+
+<section class="fees" id="fees">
+  <div class="split">
+    <h2>Fees</h2>
+    <p>Join our Saturday class at the academy, or arrange private sessions at home.</p>
+  </div>
+  <div class="ways">
+    <article>
+      <h3>At the academy</h3>
+      <dl class="prices">
+        <div><dt>Children and teenagers</dt><dd>₦15,000 <small>per month</small></dd></div>
+        <div><dt>Adults</dt><dd>₦20,000 <small>per month</small></dd></div>
+        <div><dt>Registration form</dt><dd>₦1,000 <small>paid once</small></dd></div>
+      </dl>
+      <p>Please bring a passport photograph with your completed form.</p>
+      <a class="btn btn-red" href="#start" data-how="at the academy">Join the academy</a>
+    </article>
+    <article>
+      <h3>Private or home sessions</h3>
+      <p>Train with one of our coaches at your home, at a time agreed with you.</p>
+      <p>Fees depend on where you are in Lagos. Message us for the current rate card.</p>
+      <a class="btn btn-white" href="https://wa.me/2349061378965?text=Hello%20SH%20Taekwondo%20Academy.%20Please%20send%20me%20the%20rate%20card%20for%20private%20or%20home%20sessions.%20My%20area%20is%3A%20" target="_blank" rel="noopener">Request the rate card</a>
+    </article>
+  </div>
+  <div class="schools" id="schools">
+    <div class="split">
+      <h3>School programme</h3>
+      <p>Fees are per child, per term. Uniform, grading and competition fees are separate.</p>
+    </div>
+    <ul>
+      <li><b>Mainland 1</b><span>Ikeja, Surulere, Yaba, Ogudu, Magodo, Festac, Gbagada</span><strong>₦15,000</strong></li>
+      <li><b>Mainland 2</b><span>Egbeda, Ipaja, Ikotun, Ikorodu, Akute, Agbara</span><strong>₦20,000</strong></li>
+      <li><b>Island 1</b><span>Ikoyi, Victoria Island, Lekki 1, CMS, Obalende, Banana Island</span><strong>₦25,000</strong></li>
+      <li><b>Island 2</b><span>Ajah, Lekki 2, Sangotedo and nearby areas</span><strong>₦30,000</strong></li>
+    </ul>
+    <a class="btn btn-ink" href="#start" data-who="My school">Enquire for your school</a>
+  </div>
 </section>
 
 <section class="defence">
@@ -99,36 +158,82 @@
     <li style="--c:#f7c61e;--t:#131214"><b>Yellow</b><span>Sound stance and basic technique.</span></li>
     <li style="--c:#12824a;--t:#fff"><b>Green</b><span>Growing skill and balance.</span></li>
     <li style="--c:#1d3fae;--t:#fff"><b>Blue</b><span>Greater precision and awareness.</span></li>
+    <li style="--c:#6b3f22;--t:#fff"><b>Brown</b><span>Refined technique and responsibility.</span></li>
     <li style="--c:#d3202f;--t:#fff"><b>Red</b><span>Advanced technique, applied with control.</span></li>
     <li style="--c:#050505;--t:#fff" class="black"><b>Black</b><span>A strong foundation and a commitment to keep learning.</span></li>
   </ol>
 </section>
 
 <section class="coaches" id="coaches">
-  <div class="coaches-head">
+  <div class="split">
     <h2>Meet our coaches</h2>
-    <p>Our motto, <strong>Beyond the Art</strong>, guides how we teach. Technique matters, and so do the discipline, respect and confidence students carry into daily life.</p>
+    <p>Our coaches teach at the academy, in schools and in private sessions across Lagos.</p>
   </div>
   <div class="pair">
     <article class="on-red">
       <img src="assets/img/coach-ike.webp" width="800" height="1200" loading="lazy" alt="Coach Ike Odili in a fighting stance, wearing a black belt">
       <div>
         <h3>Ike Odili</h3>
-        <p class="role">Head coach</p>
+        <p class="role">Coach</p>
         <p>Coach Ike leads the academy's taekwondo training and works with students from beginner level upwards.</p>
         <a href="https://www.instagram.com/official_hikay/" target="_blank" rel="noopener">Follow Coach Ike on Instagram</a>
       </div>
     </article>
     <article class="on-ink">
-      <img src="assets/img/coach-spec.webp" width="860" height="1000" loading="lazy" alt="Coach Spec in a taekwondo uniform, arms folded">
+      <img src="assets/img/coach-spec.webp" width="860" height="1000" loading="lazy" alt="Coach Peculiar Odili in a taekwondo uniform, arms folded">
       <div>
-        <h3>Coach Spec</h3>
-        <p class="role">Fitness and women's self-defence</p>
-        <p>Coach Spec teaches fitness and practical self-defence for women, with hands-on instruction and individual correction.</p>
-        <a href="https://www.instagram.com/specfitness_ng/" target="_blank" rel="noopener">Follow Coach Spec on Instagram</a>
+        <h3>Peculiar Odili</h3>
+        <p class="role">Coach, fitness and women's self-defence</p>
+        <p>Coach Peculiar, also known as Spec, teaches fitness and practical self-defence for women, with individual correction.</p>
+        <a href="https://www.instagram.com/specfitness_ng/" target="_blank" rel="noopener">Follow Coach Peculiar on Instagram</a>
       </div>
     </article>
   </div>
+  <div class="trio">
+    <article class="on-blue">
+      <img src="assets/img/coach-razak.webp" width="1000" height="1179" loading="lazy" alt="Coach Abdulrazak Musa with arms folded, wearing an instructor shirt">
+      <div>
+        <h3>Abdulrazak Musa</h3>
+        <p class="role">Coach</p>
+      </div>
+    </article>
+    <article class="on-ink">
+      <img src="assets/img/coach-moshoodat.webp" width="1000" height="1030" loading="lazy" alt="Coach Moshoodat Ayoola performing a taekwondo form in uniform">
+      <div>
+        <h3>Moshoodat Ayoola</h3>
+        <p class="role">Coach</p>
+      </div>
+    </article>
+    <article class="on-red">
+      <img src="assets/img/coach-benjamin.webp" width="1000" height="1200" loading="lazy" alt="Coach Benjamin with arms folded, wearing an instructor shirt">
+      <div>
+        <h3>Benjamin</h3>
+        <p class="role">Coach</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <img src="assets/img/instructor.webp" width="400" height="600" loading="lazy" alt="An instructor leading a warm-up outdoors with arms stretched wide">
+  <div>
+    <h2>Where we train</h2>
+    <dl>
+      <div><dt>Training time</dt><dd>Saturdays, 9am to 11am</dd></div>
+      <div><dt>Address</dt><dd>Army Field, T.A. Lagbaja Cantonment, Maryland, Ikeja, Lagos</dd></div>
+    </dl>
+    <a class="btn btn-white" href="https://www.google.com/maps/search/?api=1&amp;query=Lagbaja+Cantonment+Maryland+Ikeja+Lagos" target="_blank" rel="noopener">Find us on Google Maps</a>
+  </div>
+</section>
+
+<section class="why">
+  <h2>Why SH Taekwondo Academy</h2>
+  <ul>
+    <li><h3>A full coaching team</h3><p>Several coaches work together, so students get attention and correction in class.</p></li>
+    <li><h3>Training for every age</h3><p>Children, teenagers and adults all have a place to start, with no experience needed.</p></li>
+    <li><h3>We come to you</h3><p>Schools and families across the Mainland and the Island can train on their own premises.</p></li>
+    <li><h3>Character with technique</h3><p>Discipline, respect and self-control are taught alongside every kick.</p></li>
+  </ul>
 </section>
 
 <section class="start" id="start">
@@ -151,9 +256,8 @@
       <label><input type="radio" name="what" value="Self-defence"><span>Self-defence</span></label>
     </div></fieldset>
     <fieldset><legend>How would you like to train?</legend><div class="chips">
-      <label><input type="radio" name="how" value="group class" checked><span>Group class</span></label>
-      <label><input type="radio" name="how" value="private sessions"><span>Private</span></label>
-      <label><input type="radio" name="how" value="online sessions"><span>Online</span></label>
+      <label><input type="radio" name="how" value="at the academy" checked><span>At the academy</span></label>
+      <label><input type="radio" name="how" value="in private or home sessions"><span>Private or home</span></label>
     </div></fieldset>
     <label class="name">Your name <input name="name" autocomplete="name" maxlength="60"></label>
     <output id="preview" aria-live="polite"></output>
@@ -161,15 +265,27 @@
   </form>
 </section>
 
+<section class="jobs" id="team">
+  <div class="split">
+    <h2>Join our team</h2>
+    <div>
+      <p>We are looking for people to fill two roles:</p>
+      <ul><li>Junior Coach</li><li>Social Media Manager</li></ul>
+      <p>To apply, send us your CV and a cover letter.</p>
+      <a class="btn btn-white" href="https://wa.me/2349061378965?text=Hello%20SH%20Taekwondo%20Academy.%20I%20would%20like%20to%20apply%20for%20a%20role%20on%20your%20team.%20The%20role%20is%3A%20" target="_blank" rel="noopener">Apply on WhatsApp</a>
+    </div>
+  </div>
+</section>
+
 </main>
 
 <footer>
   <p class="big" aria-hidden="true">Beyond the art</p>
   <div>
-    <p>SH Taekwondo Academy, Lagos, Nigeria. <a href="https://www.instagram.com/sh_taekwondo_academy/" target="_blank" rel="noopener">Follow us on Instagram</a></p>
-    <p><a href="https://wa.me/2349061378965" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p>SH Taekwondo Academy<br>Army Field, T.A. Lagbaja Cantonment, Maryland, Ikeja, Lagos</p>
+    <p><a href="tel:+2349061378965">0906 137 8965</a> <a href="https://wa.me/2349061378965" target="_blank" rel="noopener">WhatsApp</a> <a href="https://www.instagram.com/sh_taekwondo_academy/" target="_blank" rel="noopener">Instagram</a></p>
   </div>
 </footer>
-<script src="main.js?v=c69539e6" defer></script>
+<script src="main.js?v=dd997d0b" defer></script>
 </body>
 </html>
