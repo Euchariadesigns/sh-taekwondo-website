@@ -11,11 +11,11 @@
   --out:cubic-bezier(.16,1,.3,1);
 }
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;scroll-padding-top:4.5rem;-webkit-text-size-adjust:100%}
+html{scroll-behavior:smooth;scroll-padding-top:5rem;-webkit-text-size-adjust:100%}
 body{font:400 1.125rem/1.55 Barlow,sans-serif;color:var(--ink);background:var(--ink);overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
-h1,h2,h3,summary,.belts b,.big,.slogan,.band p,.mark b,.schools b,.schools strong{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.04}
+h1,h2,h3,summary,.belts b,.big,.slogan,.band p,.schools b,.schools strong{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.04}
 h2{font-size:clamp(2.75rem,7vw,6rem);text-wrap:balance}
 p{max-width:34rem;text-wrap:pretty}
 :focus-visible{outline:3px solid currentColor;outline-offset:4px}
@@ -39,10 +39,9 @@ p{max-width:34rem;text-wrap:pretty}
 }
 
 /* header */
-.bar{position:sticky;top:0;z-index:10;height:4.25rem;display:flex;align-items:center;gap:2rem;padding:0 var(--pad);background:var(--ink);color:#fff}
-.mark{display:flex;align-items:center;gap:.6rem;text-decoration:none;margin-right:auto}
-.mark b{font-size:2rem;line-height:1;background:var(--red);padding:.15rem .5rem .2rem}
-.mark span{font-weight:700;font-size:.95rem;line-height:1.1}
+.bar{position:sticky;top:0;z-index:10;height:5rem;display:flex;align-items:center;gap:2rem;padding:0 var(--pad);background:#fff;color:var(--ink)}
+.mark{margin-right:auto}
+.mark img{height:4rem;width:auto}
 .bar nav{display:flex;align-items:center;gap:1.75rem}
 .bar nav a:not(.btn){text-decoration:none;padding:.5rem 0;border-bottom:2px solid transparent}
 .bar nav a:not(.btn):hover{border-color:var(--red)}
@@ -51,7 +50,7 @@ p{max-width:34rem;text-wrap:pretty}
 .menu-btn[aria-expanded=true] i{height:3px;border-bottom:0}
 
 /* hero */
-.hero{--band:4.5rem;position:relative;isolation:isolate;overflow:hidden;background:var(--ink);color:#fff;height:calc(100svh - 4.25rem);min-height:34rem;max-height:62rem;display:flex;flex-direction:column}
+.hero{--band:4.5rem;position:relative;isolation:isolate;overflow:hidden;background:var(--ink);color:#fff;height:calc(100svh - 5rem);min-height:34rem;max-height:62rem;display:flex;flex-direction:column}
 .hero-photo{position:absolute;z-index:-3;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
 .hero-text{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:2rem var(--pad)}
 h1{font-size:clamp(3.4rem,min(12vw,23svh),13rem);line-height:1;max-width:7.2em}
@@ -77,8 +76,16 @@ h1{font-size:clamp(3.4rem,min(12vw,23svh),13rem);line-height:1;max-width:7.2em}
 
 /* club */
 .club{background:#fff;padding:clamp(4.5rem,9vw,8rem) var(--pad)}
-.club .split{align-items:start}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 4rem;margin-top:clamp(1.75rem,3.5vw,3rem)}
+.about>p{font-size:clamp(1.4rem,2.3vw,2.1rem);line-height:1.35;max-width:24em}
+.about div p{font-size:1.2rem;max-width:38rem}
+.about p+p{margin-top:1rem}
 .team{width:100%;margin-top:clamp(2.5rem,5vw,4.5rem);aspect-ratio:16/9;object-fit:cover;object-position:50% 25%}
+.aims{display:grid;grid-template-columns:1fr 1fr;color:#fff}
+.aims div{background:var(--red);padding:clamp(3.5rem,7vw,6.5rem) var(--pad)}
+.aims div+div{background:var(--ink)}
+.aims h2{font-size:clamp(2.5rem,5.2vw,4.75rem)}
+.aims p{margin-top:1.25rem;font-size:clamp(1.2rem,1.7vw,1.5rem);line-height:1.45}
 .what{background:var(--blue);color:#fff;padding:clamp(4.5rem,9vw,8rem) var(--pad);display:grid;grid-template-columns:7fr 5fr;gap:2.5rem 4rem}
 .what p{font-size:1.25rem}
 .what p+p{margin-top:1rem}
@@ -127,6 +134,9 @@ details a{font-weight:700;text-underline-offset:.3em;text-decoration-thickness:2
 .schools li b{font-size:clamp(1.6rem,2.6vw,2.4rem)}
 .schools li span{font-size:1.15rem}
 .schools li strong{font-size:clamp(1.8rem,3vw,2.75rem);color:var(--red)}
+.private{padding-bottom:0}
+.private li{grid-template-columns:minmax(9rem,3fr) 5fr 10rem 10rem}
+.schools small{display:block;font:400 1.05rem/1.3 Barlow,sans-serif;text-transform:none;color:var(--ink)}
 
 /* self-defence */
 .defence{background:var(--red);color:#fff;display:grid;grid-template-columns:7fr 5fr;gap:clamp(1.5rem,4vw,4rem);padding:clamp(4.5rem,9vw,8rem) var(--pad)}
@@ -225,10 +235,12 @@ footer a{margin-right:1.25rem;display:inline-block;padding:.35rem 0}
   .prices div{flex-direction:column;align-items:flex-start}
   .band p{font-size:1.35rem}
   .actions .btn{padding-inline:1.1rem}
-  .split,.what,.ways,.visit,.why ul{grid-template-columns:1fr}
+  .split,.about,.aims,.what,.ways,.visit,.why ul{grid-template-columns:1fr}
   .team{width:100vw;max-width:none;margin-inline:calc(var(--pad)*-1);aspect-ratio:4/3}
   .schools li{grid-template-columns:1fr auto}
   .schools li span{grid-column:1/-1;order:3}
+  .private li{grid-template-columns:1fr 1fr;row-gap:.6rem}
+  .private li b,.private li span{grid-column:1/-1;order:0}
   .visit img{aspect-ratio:1;max-height:none}
   .coaches .trio{grid-template-columns:1fr}
   .coaches .trio img{height:22rem}
@@ -239,8 +251,8 @@ footer a{margin-right:1.25rem;display:inline-block;padding:.35rem 0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 @media(max-width:1000px){
   .menu-btn{display:flex}
-  .bar nav{display:none;position:absolute;inset:100% 0 auto;background:var(--ink);flex-direction:column;align-items:stretch;gap:0;padding:.5rem var(--pad) 1.5rem;max-height:calc(100svh - 4.25rem);overflow:auto}
+  .bar nav{display:none;position:absolute;inset:100% 0 auto;background:#fff;border-bottom:4px solid var(--red);flex-direction:column;align-items:stretch;gap:0;padding:.5rem var(--pad) 1.5rem;max-height:calc(100svh - 5rem);overflow:auto}
   .bar nav.open{display:flex}
-  .bar nav a:not(.btn){font-size:1.25rem;padding:.85rem 0;border-bottom:1px solid #45434a}
+  .bar nav a:not(.btn){font-size:1.25rem;padding:.85rem 0;border-bottom:1px solid #cfd2d8}
   .bar nav .btn{margin-top:1.25rem;text-align:center;padding:.9rem}
 }
