@@ -168,10 +168,11 @@ details a{font-weight:700;text-underline-offset:.3em;text-decoration-thickness:2
 .coaches{background:#fff;padding-top:clamp(4.5rem,10vw,9rem)}
 .coaches .split{padding:0 var(--pad);margin-bottom:clamp(2.5rem,5vw,4.5rem)}
 .pair{display:grid;grid-template-columns:1fr 1fr}
-.trio{display:grid;grid-template-columns:repeat(3,1fr)}
-.coaches .trio img{height:clamp(17rem,30vw,28rem)}
-.coaches .trio div{padding:1.75rem clamp(1.25rem,2.5vw,3rem) 2.5rem}
-.coaches .trio h3{font-size:clamp(2rem,3.2vw,3.25rem)}
+.squad{display:grid;grid-template-columns:repeat(4,1fr)}
+.coaches .squad img{height:clamp(17rem,30vw,28rem)}
+.coaches .squad div{padding:1.75rem clamp(1.25rem,2.5vw,3rem) 2.5rem}
+.coaches .squad h3{font-size:clamp(2rem,2.7vw,3.25rem)}
+@media(max-width:1100px){.squad{grid-template-columns:1fr 1fr}}
 .on-blue{background:var(--blue)}
 .coaches article{color:#fff;display:flex;flex-direction:column;overflow:hidden}
 .on-red{background:var(--red)}
@@ -245,8 +246,8 @@ footer a{margin-right:1.25rem;display:inline-block;padding:.35rem 0}
   .private li{grid-template-columns:1fr 1fr;row-gap:.6rem}
   .private li b,.private li span{grid-column:1/-1;order:0}
   .visit img{aspect-ratio:1;max-height:none}
-  .coaches .trio{grid-template-columns:1fr}
-  .coaches .trio img{height:22rem}
+  .coaches .squad{grid-template-columns:1fr}
+  .coaches .squad img{height:22rem}
   .defence{grid-template-columns:1fr}
   .belts-head,.pair,.start{grid-template-columns:1fr}
   .belts li{flex-direction:column;align-items:flex-start;justify-content:center;gap:.1rem;min-height:7rem}
