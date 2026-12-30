@@ -1,4 +1,5 @@
 const PHONE = '2349061378965';
+const SELF_DEFENCE_PHONE = '2348108673423'; // Coach Spec
 const form = document.getElementById('form');
 const preview = document.getElementById('preview');
 const send = document.getElementById('send');
@@ -16,7 +17,8 @@ function update() {
   const name = d.get('name').trim();
   const text = `Hello SH Taekwondo Academy.${name ? ` My name is ${name}.` : ''} I would like to enquire about ${d.get('what').toLowerCase()} training ${FOR[d.get('who')]}, ${d.get('how')}. Please let me know the next steps.`;
   preview.textContent = text;
-  send.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(text)}`;
+  const phone = d.get('what') === 'Self-defence' ? SELF_DEFENCE_PHONE : PHONE;
+  send.href = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
 }
 form.addEventListener('input', update);
 form.addEventListener('submit', (e) => { e.preventDefault(); send.click(); });
