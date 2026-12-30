@@ -210,7 +210,12 @@ h3{font-size:clamp(2.5rem,5.5vw,5rem)}
 .coaches .rank li{border-top:2px solid;padding:.55rem 0;font-weight:700;font-size:1.2rem}
 .coaches article a{display:inline-block;margin-top:1.25rem;padding:.4rem 0;font-weight:700;text-underline-offset:.3em;text-decoration-thickness:2px}
 
-@media(min-width:801px){
+@media(min-width:801px) and (max-width:1100px){
+  .coaches .squad .wide{grid-column:1/-1;border-top:4px solid #fff}
+  .coaches .squad .wide img{height:26rem}
+  .coaches .squad .wide .rank,.coaches .squad .wide p{max-width:42rem}
+}
+@media(min-width:1101px){
   .coaches .squad .wide{grid-column:1/-1;flex-direction:row-reverse;align-items:stretch;border-top:4px solid #fff}
   .coaches .squad .wide img{width:62%;height:auto;margin-top:2.5rem;align-self:flex-end}
   .coaches .squad .wide div{border-top:0;align-self:flex-end;padding:2rem clamp(1.25rem,2.5vw,3rem) 3rem}
