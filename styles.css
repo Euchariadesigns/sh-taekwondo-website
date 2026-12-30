@@ -265,6 +265,7 @@ footer div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem 
 footer div p{max-width:none}
 footer .credit{max-width:none;margin-top:1.5rem;font-size:.9rem;color:#b9bbc2}
 footer .credit a{margin:0;padding:0;display:inline}
+footer div p:first-child{white-space:nowrap}
 footer a{margin-right:1.25rem;display:inline-block;padding:.35rem 0}
 
 @media(max-width:800px){
