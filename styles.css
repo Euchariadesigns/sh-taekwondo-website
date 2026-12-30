@@ -189,7 +189,6 @@ details a{font-weight:700;text-underline-offset:.3em;text-decoration-thickness:2
 .coaches .squad img{height:clamp(17rem,30vw,28rem)}
 .coaches .squad div{padding:1.75rem clamp(1.25rem,2.5vw,3rem) 2.5rem}
 .coaches .squad h3{font-size:clamp(2rem,2.7vw,3.25rem)}
-.squad .no-photo{grid-column:1/-1}
 @media(max-width:1100px){.squad{grid-template-columns:1fr 1fr}}
 .on-blue{background:var(--blue)}
 .coaches article{color:#fff;display:flex;flex-direction:column;overflow:hidden}
@@ -203,6 +202,13 @@ h3{font-size:clamp(2.5rem,5.5vw,5rem)}
 .coaches .rank{list-style:none;padding:0;margin-top:1.25rem;max-width:34rem;border-bottom:2px solid}
 .coaches .rank li{border-top:2px solid;padding:.55rem 0;font-weight:700;font-size:1.2rem}
 .coaches article a{display:inline-block;margin-top:1.25rem;padding:.4rem 0;font-weight:700;text-underline-offset:.3em;text-decoration-thickness:2px}
+
+@media(min-width:801px){
+  .coaches .squad .wide{grid-column:1/-1;flex-direction:row-reverse;align-items:stretch;border-top:4px solid #fff}
+  .coaches .squad .wide img{width:62%;height:auto;margin-top:2.5rem;align-self:flex-end}
+  .coaches .squad .wide div{border-top:0;align-self:flex-end;padding:2rem clamp(1.25rem,2.5vw,3rem) 3rem}
+  .coaches .squad .wide h3{font-size:clamp(2.25rem,3.8vw,4rem)}
+}
 
 /* where we train */
 .visit{background:var(--ink);color:#fff;display:grid;grid-template-columns:5fr 7fr;border-top:4px solid #fff}
@@ -274,6 +280,7 @@ footer a{margin-right:1.25rem;display:inline-block;padding:.35rem 0}
   .visit img{aspect-ratio:1;max-height:none}
   .coaches .squad{grid-template-columns:1fr}
   .coaches .squad img{height:22rem}
+  .coaches .squad .wide img{height:auto}
   .defence{grid-template-columns:1fr}
   .belts-head,.pair,.start{grid-template-columns:1fr}
   .belts li{flex-direction:column;align-items:flex-start;justify-content:center;gap:.1rem;min-height:7rem}
