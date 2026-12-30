@@ -187,14 +187,14 @@ details a{font-weight:700;text-underline-offset:.3em;text-decoration-thickness:2
 .pair{display:grid;grid-template-columns:1fr 1fr}
 .squad{display:grid;grid-template-columns:repeat(4,1fr)}
 .coaches .squad img{height:clamp(17rem,30vw,28rem)}
-.coaches .squad div{padding:1.75rem clamp(1.25rem,2.5vw,3rem) 2.5rem}
+.coaches .squad article>div{padding:1.75rem clamp(1.25rem,2.5vw,3rem) 2.5rem}
 .coaches .squad h3{font-size:clamp(2rem,2.7vw,3.25rem)}
 @media(max-width:1100px){.squad{grid-template-columns:1fr 1fr}}
 .coaches .squad p:not(.role),.coaches .squad .rank li{font-size:1.1rem}
 /* names, ranks and write-ups line up across the row */
 @media(min-width:801px){@supports(grid-template-rows:subgrid){
-  .coaches .squad article:not(.wide){display:grid;grid-row:span 6;grid-template-rows:subgrid}
-  .coaches .squad article:not(.wide) div{display:grid;grid-row:span 5;grid-template-rows:subgrid}
+  .coaches .squad article:not(.wide){display:grid;grid-row:span 5;grid-template-rows:subgrid}
+  .coaches .squad article:not(.wide)>div{display:grid;grid-row:span 4;grid-template-rows:subgrid}
   .coaches .squad .rank{align-self:start}
 }}
 .on-blue{background:var(--blue)}
@@ -202,7 +202,7 @@ details a{font-weight:700;text-underline-offset:.3em;text-decoration-thickness:2
 .on-red{background:var(--red)}
 .on-ink{background:var(--ink)}
 .coaches article img{height:clamp(22rem,44vw,40rem);width:100%;object-fit:contain;object-position:50% 100%;margin-top:3rem}
-.coaches article div{position:relative;border-top:4px solid #fff;flex:1;padding:2.25rem var(--pad) 3.5rem;background:inherit}
+.coaches article>div{position:relative;border-top:4px solid #fff;flex:1;padding:2.25rem var(--pad) 3.5rem;background:inherit}
 h3{font-size:clamp(2.5rem,5.5vw,5rem)}
 .coaches article p{margin-top:1rem;font-size:1.2rem}
 .coaches article .role{font-weight:700;margin-top:.5rem}
@@ -216,9 +216,10 @@ h3{font-size:clamp(2.5rem,5.5vw,5rem)}
   .coaches .squad .wide .rank,.coaches .squad .wide p{max-width:42rem}
 }
 @media(min-width:1101px){
+  .coaches .squad article:not(.wide) h3{word-spacing:100vw}
   .coaches .squad .wide{grid-column:1/-1;flex-direction:row-reverse;align-items:stretch;border-top:4px solid #fff}
   .coaches .squad .wide img{width:62%;height:auto;margin-top:2.5rem;align-self:flex-end}
-  .coaches .squad .wide div{border-top:0;align-self:flex-end;padding:2rem clamp(1.25rem,2.5vw,3rem) 3rem}
+  .coaches .squad .wide>div{border-top:0;align-self:flex-end;padding:2rem clamp(1.25rem,2.5vw,3rem) 3rem}
   .coaches .squad .wide h3{font-size:clamp(2.25rem,3.8vw,4rem)}
 }
 
