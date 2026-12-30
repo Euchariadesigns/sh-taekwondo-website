@@ -172,6 +172,7 @@ details a{font-weight:700;text-underline-offset:.3em;text-decoration-thickness:2
 .coaches .squad img{height:clamp(17rem,30vw,28rem)}
 .coaches .squad div{padding:1.75rem clamp(1.25rem,2.5vw,3rem) 2.5rem}
 .coaches .squad h3{font-size:clamp(2rem,2.7vw,3.25rem)}
+.squad .no-photo{grid-column:1/-1}
 @media(max-width:1100px){.squad{grid-template-columns:1fr 1fr}}
 .on-blue{background:var(--blue)}
 .coaches article{color:#fff;display:flex;flex-direction:column;overflow:hidden}
