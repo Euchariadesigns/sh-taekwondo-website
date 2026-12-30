@@ -214,7 +214,7 @@ h3{font-size:clamp(2.5rem,5.5vw,5rem)}
 }
 @media(min-width:801px) and (max-width:1100px){
   .coaches article:not(.lead)>div{padding-left:1.5rem;padding-right:1.5rem}
-  .coaches .rank li{font-size:1.05rem}
+  .coaches .rank li{font-size:1rem}
 }
 
 /* where we train */
