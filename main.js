@@ -70,3 +70,16 @@ menu.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false
 document.addEventListener('keydown', (e) => {
   if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); menuBtn.focus(); }
 });
+
+// Copy the account number. If the browser refuses, select it so it can be copied by hand.
+const account = document.getElementById('account');
+const copied = document.getElementById('copied');
+document.getElementById('copy').addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText(account.textContent);
+    copied.textContent = 'Account number copied.';
+  } catch {
+    getSelection().selectAllChildren(account);
+    copied.textContent = 'Press and hold the selected number to copy it.';
+  }
+});
